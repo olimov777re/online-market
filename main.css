@@ -1,0 +1,260 @@
+/* inter-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/inter-v20-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --bgcolor:white;
+    --textcolor:black;
+    --navcolor: rgba(27, 22, 54, 1);
+    --itemcolor: rgba(255, 255, 255, 1);
+    --titlecolor: rgba(27, 22, 54, 1);
+    --popcolor: rgba(110, 106, 133, 1);
+    --bordercolor:rgba(230, 227, 240, 1);
+
+
+}
+.dark{
+    --bgcolor: rgba(18, 15, 36, 1);
+    --textcolor:white;
+    --navcolor: rgba(243, 241, 255, 1);
+    --itemcolor: rgba(18, 15, 36, 1);
+    --titlecolor: rgba(243, 241, 255, 1);
+    --popcolor: rgba(164, 159, 192, 1);
+    --bordercolor:rgba(46, 41, 80, 1);
+}
+
+
+a{
+    display: block;
+    text-decoration: none;
+}
+
+ol, ul{
+    list-style: none;
+}
+
+img{
+    display: block;
+}
+
+.container{
+    width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ----------------Pop-----------------start---------------- */
+main{
+    margin-top: 50px;
+    background-color: var(--bgcolor);
+}
+
+body{
+    
+    background-color: var(--bgcolor);
+
+}
+
+
+.pop__title{
+
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-weight: 700;
+    color: var(--textcolor);
+    margin-bottom: 28px;
+}
+
+.w{
+    display: flex;
+}
+
+.btn {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all .3s ease;
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn:hover {
+    transform:scale(1.1);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.15);
+    opacity: 0;
+    transition: opacity .3s;
+}
+
+.btn:hover::after {
+    opacity: 1;
+}
+
+.pop__btn{
+    width: 96px;
+    opacity: 1;
+    height: 40px;
+    background: var(--navcolor);
+    color: var(--bgcolor);
+    outline: none;
+    border: none;
+    border-radius: 55px;
+    gap: 10px;
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-weight: 700;
+}
+
+
+span{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.quloqchin{
+    margin-bottom: 65px;
+    padding-left: 40px;
+}
+
+.watch{
+    margin-bottom: 25px;
+    padding-left: 64px;
+}
+
+.phone{
+    margin-bottom: 25px;
+    padding-left: 67px;
+}
+
+.imgo{
+    padding-left: 14px;
+    margin-bottom: 100px;
+    padding-left: 24px;
+}
+
+.bag{
+    margin-bottom: 42px;
+    padding-left: 64px;
+}
+
+.speaker{
+    margin-bottom: 70px;
+    padding-left: 60px;
+}
+
+.laptop{
+    margin-bottom: 110px;
+    padding-left: 7px;
+}
+
+.foto{
+    padding-left: 40px;
+}
+
+
+.pop__list{
+    margin-top: 56px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 1200px;
+    gap: 32px;
+    
+}
+
+.pop__item{
+    width: 276px;
+    padding: 10px;
+    transition: transform 0.4 linear;
+    border: 1px solid var(--bordercolor);
+    background: var(--itemcolor);
+    border-radius: 15px;
+}
+
+.pop__item:hover{
+    transform: scale(1.05);
+}
+
+.pop__plus{
+    width: 40px;
+    height: 40px;
+}
+
+.pop__text{
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-weight: 700;
+    color: rgba(110, 106, 133, 1);
+    margin-bottom: 4px;
+}
+
+.pop__titles{
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 17px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-weight: 700;
+    color: var(--titlecolor);
+    margin-bottom: 10px;
+}
+
+.pops{
+    margin-bottom: 19px;
+    color: var(--popcolor);
+}
+
+.foto{
+    margin-bottom: 100px;
+}
+
+.pop__sum{
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 19px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-weight: 700;
+    color: var(--titlecolor);
+
+}
+
+
+
